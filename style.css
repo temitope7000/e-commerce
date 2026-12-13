@@ -2,6 +2,7 @@
 padding: 0;
 margin: 0;
 box-sizing: border-box;
+overflow-x: hidden;
 }
 body{
     margin: 50px;
@@ -777,6 +778,7 @@ footer .aside-1 .minor{
 
     body {
         margin: 0;
+        overflow-x: hidden;
     }
 
     header {
